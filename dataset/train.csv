@@ -1,0 +1,31 @@
+sentence,labels
+I love this phone,Neutral Positive Neutral Positive
+This laptop is terrible,Neutral Neutral Neutral Negative
+The food tastes amazing,Neutral Neutral Neutral Positive
+The service was bad,Neutral Neutral Neutral Negative
+I am very happy today,Neutral Neutral Positive Positive Neutral
+He hates this movie,Neutral Negative Neutral Negative
+She likes ice cream,Neutral Positive Neutral Positive
+The weather is beautiful,Neutral Neutral Neutral Positive
+This book is boring,Neutral Neutral Neutral Negative
+I enjoy playing football,Neutral Positive Neutral Positive
+The coffee is too hot,Neutral Neutral Neutral Neutral
+This camera takes great pictures,Neutral Neutral Neutral Positive Positive
+The battery life is awful,Neutral Neutral Neutral Negative
+My friends are supportive,Neutral Neutral Neutral Positive
+The exam was difficult,Neutral Neutral Neutral Negative
+The hotel room was clean,Neutral Neutral Neutral Positive
+The internet connection is slow,Neutral Neutral Neutral Negative
+I feel excited today,Neutral Positive Positive Neutral
+The teacher explained well,Neutral Neutral Positive
+This dress looks beautiful,Neutral Neutral Positive
+The weather became worse,Neutral Neutral Negative
+He is an honest person,Neutral Neutral Neutral Positive
+She cooked delicious food,Neutral Neutral Positive Positive
+The movie was boring and slow,Neutral Neutral Negative Neutral Negative
+The phone battery drains quickly,Neutral Neutral Negative Neutral
+I found the lecture interesting,Neutral Neutral Neutral Positive
+The music sounds wonderful,Neutral Neutral Positive
+This place is crowded,Neutral Neutral Negative
+The customer support helped me,Neutral Neutral Neutral Positive Positive
+I dislike waiting in long queues,Neutral Negative Neutral Neutral Neutral
